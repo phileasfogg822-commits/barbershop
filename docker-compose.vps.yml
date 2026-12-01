@@ -1,16 +1,20 @@
 # VPS override — use free host ports on srv1373187 (72.61.115.120).
 # Local defaults in docker-compose.yml stay unchanged.
+# NOTE: ports use !override — plain compose merge ADDS the override ports
+# alongside the base ones (api ended up on both 3001 and 8121, and web
+# failed entirely because base 8080 is already taken on the VPS by
+# Madinah Cats). !override replaces the base port list.
 # Deploy: docker compose -f docker-compose.yml -f docker-compose.vps.yml up -d --build
 services:
   postgres:
     volumes:
       - ./postgres/init:/docker-entrypoint-initdb.d:ro
   api:
-    ports:
+    ports: !override
       - "8121:3001"
   web:
-    ports:
+    ports: !override
       - "8120:80"
   n8n:
-    ports:
+    ports: !override
       - "5679:5678"
