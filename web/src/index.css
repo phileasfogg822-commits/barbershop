@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* System fonts only — no Google Fonts, no third-party font loads (GDPR §4). */
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}

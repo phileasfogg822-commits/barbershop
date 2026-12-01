@@ -1,0 +1,16 @@
+# VPS override — use free host ports on srv1373187 (72.61.115.120).
+# Local defaults in docker-compose.yml stay unchanged.
+# Deploy: docker compose -f docker-compose.yml -f docker-compose.vps.yml up -d --build
+services:
+  postgres:
+    volumes:
+      - ./postgres/init:/docker-entrypoint-initdb.d:ro
+  api:
+    ports:
+      - "8121:3001"
+  web:
+    ports:
+      - "8120:80"
+  n8n:
+    ports:
+      - "5679:5678"
