@@ -99,6 +99,82 @@ export default function Landing() {
         </div>
       </section>
 
+      {/* Pricing — no price is set for BarberBook anywhere, so none is invented here */}
+      <section id="pricing" className="mt-12 rounded-2xl bg-amber-900 p-6 text-amber-50 shadow-sm sm:p-8">
+        <h2 className="text-2xl font-bold">Pricing — confirmed on enquiry, 7-day free trial</h2>
+        <p className="mt-2 max-w-3xl text-amber-100">
+          There is no fixed price list yet, and we will not invent one. When you register your
+          interest, the price for your shop is confirmed with you directly — and every new shop
+          starts with a 7-day free trial, so you can take real bookings before you pay anything.
+        </p>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2">
+          {[
+            ['Multi-shop platform', 'Your shop is its own tenant: its own page, its own customers, its own bookings — never mixed with another shop.'],
+            ['Live booking', 'Customers book online day and night from your shop page, with real availability and no double-bookings.'],
+            ['WhatsApp reminders', 'Confirmation and reminder messages over the WhatsApp Cloud API, sent only about a customer’s own booking — response-only, no broadcasts, no marketing.'],
+            ['Dashboard', 'Today’s day book, every booking and customer, and takings recorded — on your phone, in the shop or at home.'],
+          ].map(([t, d]) => (
+            <div key={t} className="rounded-xl bg-amber-950/40 p-5">
+              <p className="font-bold">{t}</p>
+              <p className="mt-2 text-sm text-amber-100">{d}</p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link to="/setup" className="rounded-lg bg-amber-50 px-5 py-3 font-semibold text-amber-900">Start your 7-day free trial — register your shop</Link>
+          <Link to="/login" className="rounded-lg border border-amber-200 px-5 py-3 font-semibold">Owner sign-in</Link>
+        </div>
+      </section>
+
+      {/* Modules — the real modules in the platform */}
+      <section id="modules" className="mt-12">
+        <h2 className="text-2xl font-bold">Everything in the platform, in one place</h2>
+        <p className="mt-2 max-w-3xl text-stone-600">
+          BarberBook is not one booking form — it is the whole shop system. Every module below is
+          part of the platform your shop runs on.
+        </p>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            ['Shops', 'Your shop page with your name, logo, brand colour, address and hours — the page customers book from.'],
+            ['Live calendar booking', 'Real availability by barber and by service. A slot that is taken is gone; two people can never take the same chair.'],
+            ['Services & barbers', 'Your services with real prices and durations, and which barber does which service.'],
+            ['Rota & holidays', 'Each barber’s working days, breaks and holidays, so only times he is really free ever show to customers.'],
+            ['Customers', 'Your customer list with their bookings and favourite barber — and one-tap rebooking for them.'],
+            ['Dashboard & reports', 'Today’s day book, upcoming bookings and takings recorded, including completed bookings and revenue.'],
+            ['WhatsApp notifications', 'Booking confirmation and reminder over the WhatsApp Cloud API — response-only, only about the customer’s own booking.'],
+            ['Settings & white-label', 'Your branding, opening hours, booking rules and deposits, plus separate logins for owner, manager, barber and receptionist.'],
+          ].map(([t, d]) => (
+            <div key={t} className="rounded-xl border bg-white p-5 shadow-sm">
+              <p className="font-bold">{t}</p>
+              <p className="mt-2 text-sm text-stone-600">{d}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Workflow — one booking from registration to done */}
+      <section id="workflow" className="mt-12 rounded-2xl bg-white p-6 shadow-sm sm:p-8">
+        <h2 className="text-2xl font-bold">How a booking flows — from your shop to a finished cut</h2>
+        <p className="mt-2 max-w-3xl text-stone-600">
+          Five steps, and the shop owner only touches the first two. After that, the customer and
+          BarberBook do the work.
+        </p>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          {[
+            ['1. Owner registers the shop', 'Name, address, hours and WhatsApp number. Your shop page is yours — your name, your logo, your colours.'],
+            ['2. Add services & barbers', 'Services with real prices and times, barbers with their rota, breaks and holidays, and who does what.'],
+            ['3. Customers book online', 'They pick a service, a barber and a time from live availability — at midnight, on a Sunday, whenever they decide.'],
+            ['4. WhatsApp confirm + reminder', 'The customer gets a WhatsApp confirmation, then a reminder before the appointment — only about their own booking.'],
+            ['5. Barber marks it done', 'The cut happens, the booking is marked completed, and the takings are recorded on the dashboard.'],
+          ].map(([t, d]) => (
+            <div key={t} className="rounded-xl border bg-stone-50 p-5">
+              <p className="font-bold">{t}</p>
+              <p className="mt-2 text-sm text-stone-600">{d}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* How registering works */}
       <section className="mt-12">
         <h2 className="text-2xl font-bold">Registering your shop takes minutes</h2>
