@@ -4,7 +4,7 @@ export function Header() {
   return (
     <header className="bg-amber-900 text-amber-50">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        <Link to="/" className="text-xl font-bold tracking-tight">Barber Shop</Link>
+        <Link to="/" className="text-xl font-bold tracking-tight">BarberBook</Link>
         <nav className="flex gap-4 text-sm">
           <Link to="/" className="hover:underline">Find a shop</Link>
           <Link to="/my-bookings" className="hover:underline">My bookings</Link>
@@ -20,8 +20,8 @@ export function Footer() {
     <footer className="mt-16 border-t bg-stone-100 text-sm text-stone-600">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-3">
         <div>
-          <p className="font-bold text-stone-800">Barber Shop</p>
-          <p className="mt-2">Book a barber near you. Live availability, no double-booking, WhatsApp confirmation.</p>
+          <p className="font-bold text-stone-800">BarberBook</p>
+          <p className="mt-2">Online booking for barber shops. Live availability, no double-booking, WhatsApp confirmation. Register your shop and fill your chairs.</p>
           <p className="mt-2"><Link to="/privacy" className="underline">Privacy notice</Link></p>
         </div>
         <div>
